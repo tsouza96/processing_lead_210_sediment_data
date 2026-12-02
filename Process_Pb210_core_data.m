@@ -22,7 +22,7 @@
 
 clear; close;
 
-codefolder = 'C:\Users\souza\Dropbox\CoosBay\Alpha\Modeling'; %Where the code is save
+codefolder = 'C:\Users\souza\Dropbox\CoosBay\Alpha\Modeling'; %Where the code is saved
 datafolder = 'C:\Users\souza\Dropbox\CoosBay\Alpha\Modeling\BC_Model'; %Where your CSV data lives
 outputfolder = 'C:\Users\souza\Dropbox\CoosBay\Alpha\Modeling\BC_Model'; %Where you want your data output to go
 site = cellstr("BC");
