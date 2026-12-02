@@ -17,7 +17,7 @@
 % folder shown is correct, all remaining data and four figure will then be
 % created and saved to that folder
 
-%Written by Tyler Souza, September 2022, tsouza@unc.edu
+%Written by Tyler Souza, September 2022, tyler.souza@geosyntec.com
 
 
 clear; close;
